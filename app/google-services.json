@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "682568589860",
+    "project_id": "botanoscan",
+    "storage_bucket": "botanoscan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:682568589860:android:30e8dc7f623a13c0d26eb1",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCElgPSJy7jBuMjQUmyqZtYvGh3GbTYZOk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
